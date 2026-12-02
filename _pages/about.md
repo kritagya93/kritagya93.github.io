@@ -10,7 +10,7 @@ redirect_from:
 
 I am an Assistant Professor in the [Department of Computer Science](https://www.mtsu.edu/csc/) at the [Middle Tennessee State University (MTSU)](https://www.mtsu.edu/) specializing in the area of **Cybersecurity, Blockchain and Smart Contracts, Artificial Intelligence, Data Cooperatives, Metaverse, and Quantum Computing and Communications**. 
 
-I obtained my Ph.D. in Computer Science and Engineering under the mentorship of [Prof. Dr. Ram Dantu](https://computerscience.engineering.unt.edu/people/faculty/ram-dantu) from [University of North Texas](https://computerscience.engineering.unt.edu/). 
+I obtained my Ph.D. in Computer Science and Engineering in Summer 2023 under the mentorship of [Prof. Dr. Ram Dantu](https://computerscience.engineering.unt.edu/people/faculty/ram-dantu) from [University of North Texas](https://computerscience.engineering.unt.edu/). 
 
 My research involves designing architectures, models, and algorithms with sound theoretical foundations and building prototype systems. In addition to my primary research directions, I am actively engaged in several ongoing projects, including **Resolving Interpretive Differences in Smart Contract Generation from Vague Legal Language**, **Federated Learning for Secure and Trustworthy AI**, **Secure Metaverse Systems Using Multimodal AI and AR/VR**, **Blockchain for Trusted Artificial Intelligence**, and **Data Cooperatives for Privacy and Security**. Together, these efforts reflect my broader goal of developing efficient, trustworthy, and practical solutions for real-world challenges in emerging technologies, with a particular focus on uncertainty, trust, privacy, and security.
 
@@ -22,7 +22,7 @@ I invite you to read my [publications](https://scholar.google.com/citations?hl=e
 
 
 ## News
-* 🎉 [10/26] Our paper "**Momentum in Adapter Space for Stable Heterogeneous Federated LLM Fine-Tuning**" got accepted for publication at the <i>2026 IEEE International Conference on Big Data (IEEE BigData 2026)</i>, with an acceptance rate of only 19.4%. **Many congratulations to my student (Ph.D. Candidate) and first author, Samir Poudel!**
+* 🎉 [10/26] Our paper "**Momentum in Adapter Space for Stable Heterogeneous Federated LLM Fine-Tuning**" got accepted for publication at the <i>2026 IEEE International Conference on Big Data (IEEE BigData 2026)</i> in Phoenix, Arizona, USA, with an acceptance rate of only 19.4%. **Many congratulations to my student (Ph.D. Candidate) and first author, Samir Poudel!**
 
 * 🎉 [8/26] Our paper "**Transformative Shift in Nuclear Energy Monitoring Through Blockchain and Smart Contract Driven Transparency and Integrity**" got accepted for publication at the <i>2026 IEEE 8th International Conference on Blockchain Computing and Applications (BCCA 2026)</i> in Barcelona, Spain.
 
