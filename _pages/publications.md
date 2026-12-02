@@ -6,7 +6,7 @@ author_profile: true
 ---
 
 ## 2026
-* S. Poudel and **K. Upadhyay**, "Momentum in Adapter Space for Stable Heterogeneous Federated LLM Fine-Tuning," <i>2026 IEEE International Conference on Big Data (IEEE BigData 2026),</i> Phoenix, AZ, USA, 2026. [To be published]
+* S. Poudel and **K. Upadhyay**, "Momentum in Adapter Space for Stable Heterogeneous Federated LLM Fine-Tuning," <i>2026 IEEE International Conference on Big Data (IEEE BigData 2026),</i> Phoenix, AZ, USA, 2026. <br> <a href="#"[To be published] </a>.
 
 * E. Apruda, R. Wells and **K. Upadhyay**, "Transformative Shift in Nuclear Energy Monitoring Through Blockchain and Smart Contract Driven Transparency and Integrity," <i>2026 8th International Conference on Blockchain Computing and Applications (BCCA 2026),</i> Barcelona, Spain, 2026. [To be published]
 
