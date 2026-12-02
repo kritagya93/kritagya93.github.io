@@ -4,7 +4,7 @@ title: "Talks and Presentations"
 permalink: /talks/
 author_profile: true
 ---
-* Documentation and Reproducibility in Computational Research. <i> MTSU NRT-QISE-AI, Middle Tennessee State University, Murfreesboro, TN, USA. </i>
+* Documentation and Reproducibility in Computational Research. <i> Fall 2026 - MTSU NRT-QISE-AI, Middle Tennessee State University, Murfreesboro, TN, USA. </i>
 * Blockchain & Secure Voting. <i> NepaleseInTech, Discord. </i>
 * Scam and Cybersecurity Awareness. <i> MTSU Dames Club, Middle Tennessee State University, Murfreesboro, TN, USA.  </i>
 * QuadraCode AI and VulnFusion: Deep Learning Multimodal Representations for Advanced Smart Contract Vulnerability Detection. <i> 2025 Tech Vision Conference, Jones College of Business, Middle Tennessee State University, Murfreesboro, TN, USA. </i>
