@@ -22,6 +22,8 @@ I invite you to read my [publications](https://scholar.google.com/citations?hl=e
 
 
 ## News
+* 🎉 [10/26] Our paper "**Momentum in Adapter Space for Stable Heterogeneous Federated LLM Fine-Tuning**" got accepted for publication at the <i>2026 IEEE International Conference on Big Data (IEEE BigData 2026)</i>, with an acceptance rate of only 19.4%. **Many congratulations to my student (Ph.D. Candidate) and first author, Samir Poudel!**
+
 * 🎉 [8/26] Our paper "**Transformative Shift in Nuclear Energy Monitoring Through Blockchain and Smart Contract Driven Transparency and Integrity**" got accepted for publication at the <i>2026 IEEE 8th International Conference on Blockchain Computing and Applications (BCCA 2026)</i> in Barcelona, Spain.
 
 * 🎉 [4/26] Our paper "**Who Owns the Land? Blockchain as the Answer to Corruption and Fraud**" got accepted for publication at the <i> 2026 IEEE World AI IoT Congress (AIIoT) </i> in Seattle Convention Center, USA.
