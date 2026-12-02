@@ -6,6 +6,10 @@ author_profile: true
 ---
 
 ## 2026
+* S. Poudel and **K. Upadhyay**, "Momentum in Adapter Space for Stable Heterogeneous Federated LLM Fine-Tuning," <i>2026 IEEE International Conference on Big Data (IEEE BigData 2026),</i> Phoenix, AZ, USA, 2026. [To be published]
+
+* E. Apruda, R. Wells and **K. Upadhyay**, "Transformative Shift in Nuclear Energy Monitoring Through Blockchain and Smart Contract Driven Transparency and Integrity," <i>2026 8th International Conference on Blockchain Computing and Applications (BCCA 2026),</i> Barcelona, Spain, 2026. [To be published]
+
 * S. Marahatta and **K. Upadhyay**, "Who Owns the Land? Blockchain as the Answer to Corruption and Fraud," <i>2026 IEEE World AI IoT Congress (AIIoT),</i> Seattle, WA, USA, 2026, pp. 0568-0574, doi: 10.1109/AIIoT68874.2026.11569548. <br> Full text available at <a href="https://www.researchgate.net/publication/407503407_Who_Owns_the_Land_Blockchain_as_the_Answer_to_Corruption_and_Fraud">ResearchGate</a>.
 
 ## 2025
